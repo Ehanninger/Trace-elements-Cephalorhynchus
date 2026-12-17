@@ -1,14 +1,7 @@
-Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)
+## Licence and data reuse
 
-Copyright (c) 2026 The authors and co-authors of this repository.
+**Data:** All rights reserved. The trace element datasets are publicly available for scientific transparency, verification of the associated publication and citation. Reuse for new research, secondary analyses, redistribution or derivative works requires prior consultation and written permission from either Karen A. Stockin or Eva-Maria F. Hanninger.
 
-This dataset is made available for scientific transparency and citation only.  
-Reuse, redistribution, or derivative works beyond the permissions granted under this licence require prior consultation and written permission from either Karen A. Stockin or Eva-Maria Hanninger.
+**R scripts:** The scripts may be used, adapted and shared, provided that appropriate acknowledgement is given and the associated publication is cited.
 
-Permission & enquiries:  
-Please contact:  
-Karen A. Stockin (k.a.stockin@massey.ac.nz)  
-or  
-Eva-Maria Hanninger (ehanninger@massey.ac.nz)
-
-Full license text: https://creativecommons.org/licenses/by-nc-nd/4.0/
+Please refer to the LICENSE file for the full terms of use.
